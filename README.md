@@ -56,3 +56,7 @@ Puedes editar los siguientes aspectos en `templates/index.html`:
 ## Seguridad
 
 **Importante**: Antes de desplegar en producción, cambia la `secret_key` en `app.py` por una clave segura y única.
+
+## Notas Adicionales
+
+Este proyecto incluye funcionalidad pan y pusher para gestión de notificaciones y actualizaciones en tiempo real.
